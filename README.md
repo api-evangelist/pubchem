@@ -64,65 +64,153 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PubChem is NCBI's open chemistry database containing information on more than 100 million chemical compounds. Operated by the National Center for Biotechnology Information (NCBI) at the U.S. National Institutes of Health (NIH), PubChem provides free programmatic access to chemical structures, molecular properties, bioactivity data, safety information, and drug information through REST and SOAP APIs.
+PubChem is NCBI's open chemistry database containing information on more than 100 million chemical compounds. It provides REST and view APIs for searching chemical structures, retrieving molecular properties, bioactivity data, safety information, and drug information. PubChem integrates data from hundreds of data sources and is freely accessible without authentication for standard use.
 
-## APIs
+**Areas:** Chemistry · Chemical Compounds · Drug Discovery · Bioassay · Life Sciences · NCBI · Bioinformatics
 
-### PUG REST API
-The Power User Gateway (PUG) REST API is the primary interface for programmatic access to PubChem data. It supports lookup of compounds by name, CID, SMILES, InChI, and structure search. Key operations include:
+## PubChem on APIs.io
 
-- Compound property retrieval (molecular formula, weight, logP, TPSA, etc.)
-- Structure search (substructure, superstructure, similarity)
-- Bioassay result summaries
-- Cross-reference lookups (CAS, ChEMBL, ChEBI, etc.)
-- 2D structure image generation
+Everything profiled for PubChem is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pubchem/](https://apis.io/providers/pubchem/)** — or go straight to one of the APIs or properties below.
 
-Base URL: `https://pubchem.ncbi.nlm.nih.gov/rest/pug`
+### APIs (7)
 
-Documentation: https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest
+- [PubChem PUG View API](https://apis.io/apis/pubchem/pubchem-pug-view-api/) — The PUG View API provides access to the full structured compound and substance pages as seen on the PubChem website, organized as hierarchical sections…
+- [PubChem PUG SOAP API](https://apis.io/apis/pubchem/pubchem-pug-soap-api/) — Legacy SOAP/XML web service interface for PubChem providing structure search, identity search, and chemical standardization capabilities. Supports…
+- [PubChem Structure Image Service](https://apis.io/apis/pubchem/pubchem-structure-image-service/) — Generates 2D and 3D structure images for chemical compounds by CID, SID, SMILES, or InChI. Returns PNG images at configurable sizes, suitable for embedding…
+- [PubChem Identifier Exchange Service](https://apis.io/apis/pubchem/pubchem-identifier-exchange-service/) — Bulk identifier conversion service for translating between PubChem CIDs, SIDs, and external identifiers such as CAS Registry Numbers, ChEMBL IDs, ChEBI IDs,…
+- [PubChem Compounds API](https://apis.io/apis/pubchem/pubchem-compounds-api/) — Operations on compound records
+- [PubChem Structure Search API](https://apis.io/apis/pubchem/pubchem-structure-search-api/) — Chemical structure search operations
+- [PubChem Utilities API](https://apis.io/apis/pubchem/pubchem-utilities-api/) — Utility operations
 
-### PUG View API
-The PUG View API returns the full structured data pages for compounds and substances, organized hierarchically as displayed on the PubChem website. Covers names, identifiers, structures, physical and chemical properties, safety data, pharmacology, toxicology, biological activities, and literature.
+### Published properties
 
-Base URL: `https://pubchem.ncbi.nlm.nih.gov/rest/pug_view`
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Documentation: https://pubchem.ncbi.nlm.nih.gov/docs/pug-view
+#### Agentic access (1)
 
-### PUG SOAP API (Legacy)
-Legacy SOAP/XML interface supporting structure search, identity search, and chemical standardization. New integrations should use the REST API.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-WSDL: https://pubchem.ncbi.nlm.nih.gov/pug/pugsoap.cgi?wsdl
+- [Pubchem Agentic Access](https://apis.io/agentic-access/pubchem/pubchem-agentic-access/)
 
-### Structure Image Service
-Generates 2D structure images in PNG format for compounds identified by CID, name, or SMILES.
+#### JSON Schema (1)
 
-### Identifier Exchange Service
-Bulk identifier conversion between PubChem CIDs, SIDs, and external identifiers including CAS Registry Numbers, ChEMBL, and ChEBI.
+The data models the API reads and writes.
 
-Service URL: https://pubchem.ncbi.nlm.nih.gov/idexchange/idexchange.cgi
+- [PubChem Compound Properties](https://apis.io/schemas/pubchem/compound-properties/)
 
-## Authentication
+#### JSON-LD (1)
 
-PubChem APIs are free and publicly accessible without authentication. For higher rate limits, register a free NCBI API key at https://www.ncbi.nlm.nih.gov/account/ and pass it as the `api_key` query parameter.
+Linked-data contexts for the provider's vocabulary.
 
-## Rate Limits
+- [Pubchem Context](https://apis.io/jsonld/pubchem/pubchem/)
 
-| Access Type | Rate Limit |
+#### Examples (4)
+
+Example requests and responses.
+
+- [Get Compound By Cid](https://apis.io/examples/pubchem/get-compound-by-cid/)
+- [Get Compound By Name](https://apis.io/examples/pubchem/get-compound-by-name/)
+- [Get Compound Synonyms](https://apis.io/examples/pubchem/get-compound-synonyms/)
+- [Substructure Search](https://apis.io/examples/pubchem/substructure-search/)
+
+#### Collections (3)
+
+Postman and Open Collection request collections.
+
+- [PubChem PUG REST Compounds API](https://apis.io/collections/pubchem/open-pubchem-compounds-api/)
+- [PubChem PUG REST Compounds Structure Search API](https://apis.io/collections/pubchem/open-pubchem-structure-search-api/)
+- [PubChem PUG REST Compounds Utilities API](https://apis.io/collections/pubchem/open-pubchem-utilities-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PubChem — jsonschema rules](https://apis.io/rules/pubchem/pubchem-jsonschema-spectral-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Pubchem Domain Security](https://apis.io/security/pubchem/pubchem-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Plans](https://apis.io/plans/pubchem/plans/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Rate Limits](https://apis.io/rate-limits/pubchem/rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Finops](https://apis.io/finops/pubchem/finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.nih.gov/)
+- [Documentation](https://pubchem.ncbi.nlm.nih.gov/docs/)
+- [Support](https://support.nlm.nih.gov/)
+- [Blog](https://pubchemblog.wordpress.com/)
+- [Terms of service](https://www.nlm.nih.gov/web_policies.html)
+- [Privacy policy](https://www.nlm.nih.gov/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
 |---|---|
-| Anonymous | 5 requests/second per IP |
-| NCBI API Key | 10 requests/second |
+| Discoverability | 73.2 |
+| Contract quality | 54.4 |
+| Contract governance | 9.8 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 39.5 |
 
-For bulk data needs exceeding these limits, use FTP downloads at https://ftp.ncbi.nlm.nih.gov/pubchem/
+**Agent readiness 25.8** — agent-aware
 
-## Cost
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
 
-PubChem is a free U.S. government service funded by NIH. There are no costs, subscription fees, or usage-based charges for any API or data service.
+**Regulatory alignment 14.8** — Health
 
-## Links
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pubchem/](https://apis.io/providers/pubchem/).
 
-- Website: https://pubchem.ncbi.nlm.nih.gov/
-- Documentation: https://pubchem.ncbi.nlm.nih.gov/docs/
-- Blog: https://pubchemblog.wordpress.com/
-- FTP Bulk Data: https://ftp.ncbi.nlm.nih.gov/pubchem/
-- Support: https://support.nlm.nih.gov/
-- NCBI Account (API Key): https://www.ncbi.nlm.nih.gov/account/
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PubChem: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pubchem/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
