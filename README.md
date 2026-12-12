@@ -163,6 +163,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://pubchem.ncbi.nlm.nih.gov/)
 - [Documentation](https://pubchem.ncbi.nlm.nih.gov/docs/)
+- [Getting started](https://pubchem.ncbi.nlm.nih.gov/docs/submissions-getting-started)
 - [Support](https://support.nlm.nih.gov/)
 - [Terms of service](https://www.nlm.nih.gov/web_policies.html)
 - [Privacy policy](https://www.nlm.nih.gov/privacy.html)
